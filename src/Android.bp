@@ -233,7 +233,7 @@ cc_library_shared {
         "libaudiobase",
         "libaudioclient",
         "libaudioclient_aidl_conversion",
-        "libaudiofoundation",
+        "libaudiofoundation_system",
         "libaudiomanager",
         "libbinder",
         "libdatasource",
